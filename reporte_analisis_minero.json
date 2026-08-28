@@ -1,0 +1,87 @@
+{
+    "metadata": {
+        "total_registros": 150,
+        "promedio_edad": 41.4
+    },
+    "metricas_generales": {
+        "acceso_permitido": 64,
+        "acceso_bloqueado": 86,
+        "distribucion_riesgo": {
+            "Apto / Sin Riesgo": 64,
+            "Riesgo Medio": 49,
+            "Alto Riesgo": 37
+        }
+    },
+    "analisis_por_empresa": [
+        {
+            "empresa": "Anglo American - Los Bronces",
+            "total_trabajadores": 15,
+            "permitidos": 7,
+            "bloqueados": 8,
+            "tasa_habilitacion_pct": 46.7
+        },
+        {
+            "empresa": "Codelco - División Chuquicamata",
+            "total_trabajadores": 14,
+            "permitidos": 5,
+            "bloqueados": 9,
+            "tasa_habilitacion_pct": 35.7
+        },
+        {
+            "empresa": "Codelco - División El Teniente",
+            "total_trabajadores": 10,
+            "permitidos": 4,
+            "bloqueados": 6,
+            "tasa_habilitacion_pct": 40.0
+        },
+        {
+            "empresa": "Collahuasi",
+            "total_trabajadores": 22,
+            "permitidos": 14,
+            "bloqueados": 8,
+            "tasa_habilitacion_pct": 63.6
+        },
+        {
+            "empresa": "Kennecott Chile",
+            "total_trabajadores": 17,
+            "permitidos": 7,
+            "bloqueados": 10,
+            "tasa_habilitacion_pct": 41.2
+        },
+        {
+            "empresa": "Minera Centinela",
+            "total_trabajadores": 10,
+            "permitidos": 2,
+            "bloqueados": 8,
+            "tasa_habilitacion_pct": 20.0
+        },
+        {
+            "empresa": "Minera Escondida (BHP)",
+            "total_trabajadores": 8,
+            "permitidos": 3,
+            "bloqueados": 5,
+            "tasa_habilitacion_pct": 37.5
+        },
+        {
+            "empresa": "Minera Los Pelambres (Antofagasta Minerals)",
+            "total_trabajadores": 24,
+            "permitidos": 10,
+            "bloqueados": 14,
+            "tasa_habilitacion_pct": 41.7
+        },
+        {
+            "empresa": "SQM",
+            "total_trabajadores": 20,
+            "permitidos": 8,
+            "bloqueados": 12,
+            "tasa_habilitacion_pct": 40.0
+        },
+        {
+            "empresa": "Teck Carmen de Andacollo",
+            "total_trabajadores": 10,
+            "permitidos": 4,
+            "bloqueados": 6,
+            "tasa_habilitacion_pct": 40.0
+        }
+    ]
+}

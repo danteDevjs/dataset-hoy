@@ -1,0 +1,151 @@
+﻿id_trabajador,nombre,apellido,rut,edad,empresa,cargo,tipo_contrato,inicio_contrato,fin_contrato,es_conductor,examen_preocupacional,examen_psicotecnico,examen_sensometrico,licencia_interna_conduccion,test_drogas_alcohol,acceso_mina
+TRAB-0001,Patricia,Díaz González,22.441.152-7,39,Codelco - División Chuquicamata,Chofer de Bus de Traslado,Plazo Fijo,2024-07-05,2024-10-03,SI,Pendiente,Vencido,Aprobado,No Posee,Negativo,Bloqueado
+TRAB-0002,Carlos,González Rojas,13.668.136-0,36,Teck Carmen de Andacollo,Supervisor de Mantenimiento,Plazo Fijo,2025-01-01,2025-04-01,NO,Pendiente,No Aplica,No Aplica,No Aplica,Positivo,Bloqueado
+TRAB-0003,Felipe,Silva Hernández,19.886.237-7,39,Minera Escondida (BHP),Conductor de Camión Aljibe,Faena,2025-05-23,2026-05-12,SI,Aprobado,Aprobado,Aprobado,Vigente,Negativo,Permitido
+TRAB-0004,Luis,López Díaz,16.022.674-0,44,SQM,Mecánico Maquinaria Pesada,Plazo Fijo,2024-07-12,2025-01-08,NO,Rechazado,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0005,Rodrigo,Rojas Flores,14.918.715-7,62,SQM,Electricista Mina,Faena,2026-01-14,2026-08-17,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0006,Natalia,Sepúlveda Rojas,24.349.850-0,36,Collahuasi,Ingeniero de Minas,Indefinido,2025-04-21,N/A,NO,Pendiente,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0007,Manuel,Rodríguez Rodríguez,13.514.944-4,39,Collahuasi,Supervisor de Mantenimiento,Faena,2026-02-04,2027-05-03,NO,Pendiente,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0008,Manuel,Hernández López,14.528.972-9,62,Teck Carmen de Andacollo,Chofer de Bus de Traslado,Faena,2025-08-31,2026-03-27,SI,Aprobado,Aprobado,Aprobado,Vencida,Negativo,Bloqueado
+TRAB-0009,Luis,Contreras Espinoza,24.703.008-2,42,Codelco - División Chuquicamata,Técnico Instrumental,Indefinido,2025-06-19,N/A,NO,Pendiente,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0010,Pedro,Martínez Pérez,14.137.722-4,57,Teck Carmen de Andacollo,Mecánico Maquinaria Pesada,Faena,2024-12-08,2026-01-11,NO,Rechazado,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0011,Gonzalo,Silva Pérez,18.548.432-8,53,Collahuasi,Operador de Camión Extracción,Plazo Fijo,2026-02-23,2027-02-23,SI,Aprobado,Rechazado,Rechazado,Vigente,Negativo,Bloqueado
+TRAB-0012,Rodrigo,Valenzuela Hernández,18.877.065-8,38,Teck Carmen de Andacollo,Operador de Camión Extracción,Faena,2024-07-21,2025-03-16,SI,Pendiente,Vencido,Aprobado,Vigente,Negativo,Bloqueado
+TRAB-0013,Diego,Fuentes Soto,17.612.220-6,22,Minera Los Pelambres (Antofagasta Minerals),Prevencionista de Riesgos (SNA),Plazo Fijo,2025-02-25,2025-05-26,NO,Pendiente,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0014,Constanza,Castillo Araya,20.216.824-7,34,Codelco - División El Teniente,Electricista Mina,Plazo Fijo,2025-01-23,2026-01-23,NO,Aprobado,No Aplica,No Aplica,No Aplica,Positivo,Bloqueado
+TRAB-0015,Sebastián,Torres González,11.876.828-K,45,Minera Los Pelambres (Antofagasta Minerals),Chofer de Bus de Traslado,Plazo Fijo,2025-11-25,2026-11-25,SI,Aprobado,Aprobado,Rechazado,Vencida,Negativo,Bloqueado
+TRAB-0016,Natalia,Flores Castro,12.109.911-3,30,Kennecott Chile,Prevencionista de Riesgos (SNA),Plazo Fijo,2025-10-31,2026-10-31,NO,Rechazado,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0017,Jorge,Flores Castro,22.246.211-6,34,Minera Los Pelambres (Antofagasta Minerals),Ingeniero de Minas,Faena,2024-10-02,2025-10-08,NO,Aprobado,No Aplica,No Aplica,No Aplica,Positivo,Bloqueado
+TRAB-0018,Cristian,Díaz Silva,13.769.795-3,26,Minera Centinela,Operador de Camión Extracción,Faena,2025-01-08,2025-11-01,SI,Rechazado,Aprobado,Aprobado,Vigente,Negativo,Bloqueado
+TRAB-0019,Francisco,Rojas Muñoz,24.422.288-6,43,Collahuasi,Prevencionista de Riesgos (SNA),Plazo Fijo,2025-10-17,2026-10-17,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0020,Andrea,Pérez Gutiérrez,24.803.931-8,58,SQM,Geólogo de Mina,Plazo Fijo,2024-05-17,2024-11-13,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0021,José,Díaz Tapia,17.231.838-6,44,Anglo American - Los Bronces,Ingeniero de Minas,Indefinido,2024-02-26,N/A,NO,Pendiente,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0022,Camila,Castillo Castillo,11.651.177-K,25,Anglo American - Los Bronces,Operador Planta Concentradora,Indefinido,2024-05-01,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0023,Jorge,Contreras Flores,17.526.486-4,30,Anglo American - Los Bronces,Conductor de Camión Aljibe,Indefinido,2025-04-12,N/A,SI,Aprobado,Aprobado,Aprobado,No Posee,Negativo,Bloqueado
+TRAB-0024,Carlos,Castillo Flores,24.026.215-8,22,Collahuasi,Chofer de Bus de Traslado,Plazo Fijo,2025-06-08,2025-12-05,SI,Aprobado,Aprobado,Aprobado,Vigente,Negativo,Permitido
+TRAB-0025,Rodrigo,González López,14.449.368-3,51,Minera Los Pelambres (Antofagasta Minerals),Ingeniero de Minas,Faena,2024-07-11,2025-10-18,NO,Pendiente,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0026,Pedro,Contreras Sepúlveda,13.652.414-1,25,SQM,Operador Planta Concentradora,Faena,2026-05-28,2027-05-03,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0027,Carolina,Torres Araya,24.306.265-6,55,Codelco - División El Teniente,Operador de Camión Extracción,Faena,2026-05-08,2027-02-07,SI,Aprobado,Vencido,Aprobado,Vigente,Negativo,Bloqueado
+TRAB-0028,José,Espinoza Silva,19.712.650-2,60,Minera Escondida (BHP),Supervisor de Mantenimiento,Plazo Fijo,2025-05-26,2026-05-26,NO,Rechazado,No Aplica,No Aplica,No Aplica,Positivo,Bloqueado
+TRAB-0029,Claudia,Morales Martínez,13.426.900-4,42,Codelco - División Chuquicamata,Mecánico Maquinaria Pesada,Indefinido,2026-03-17,N/A,NO,Pendiente,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0030,Cristian,Morales Castro,11.217.071-4,22,Kennecott Chile,Supervisor de Mantenimiento,Faena,2026-04-18,2026-11-21,NO,Rechazado,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0031,Claudia,Martínez Pérez,15.855.396-9,26,Codelco - División Chuquicamata,Electricista Mina,Indefinido,2026-02-18,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Positivo,Bloqueado
+TRAB-0032,Valentina,Sepúlveda Valenzuela,23.540.890-5,55,Minera Escondida (BHP),Técnico Instrumental,Faena,2025-09-26,2026-05-17,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0033,José,Díaz Gutiérrez,19.281.552-0,31,Minera Los Pelambres (Antofagasta Minerals),Mecánico Maquinaria Pesada,Faena,2025-12-26,2026-12-16,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0034,Claudia,Torres Martínez,24.195.264-6,25,Collahuasi,Técnico Instrumental,Indefinido,2024-04-01,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0035,Juan,Morales Castro,12.194.789-0,62,Minera Los Pelambres (Antofagasta Minerals),Conductor de Camión Aljibe,Faena,2025-05-03,2026-08-08,SI,Pendiente,Rechazado,Rechazado,Vigente,Negativo,Bloqueado
+TRAB-0036,Luis,Reyes Pérez,19.153.486-2,24,Minera Centinela,Supervisor de Mantenimiento,Faena,2026-02-28,2027-04-04,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0037,Diego,Rodríguez Pizarro,24.440.193-4,24,Minera Centinela,Chofer de Bus de Traslado,Faena,2025-11-16,2026-07-06,SI,Aprobado,Vencido,Aprobado,No Posee,Negativo,Bloqueado
+TRAB-0038,Francisco,Soto Pizarro,23.602.492-2,33,Anglo American - Los Bronces,Operador de Camión Extracción,Plazo Fijo,2024-07-05,2025-01-01,SI,Aprobado,Aprobado,Aprobado,Vigente,Negativo,Permitido
+TRAB-0039,Rodrigo,Muñoz Torres,13.731.818-9,34,Kennecott Chile,Electricista Mina,Indefinido,2024-04-10,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0040,Juan,Tapia Contreras,16.685.149-3,43,Minera Los Pelambres (Antofagasta Minerals),Operador de Pala,Indefinido,2025-08-04,N/A,SI,Pendiente,Vencido,Aprobado,No Posee,Negativo,Bloqueado
+TRAB-0041,Juan,Díaz Martínez,12.995.870-0,59,Minera Los Pelambres (Antofagasta Minerals),Operador de Camión Extracción,Plazo Fijo,2024-11-26,2025-05-25,SI,Aprobado,Aprobado,Aprobado,No Posee,Positivo,Bloqueado
+TRAB-0042,José,López Espinoza,13.188.992-3,38,Minera Escondida (BHP),Operador Planta Concentradora,Indefinido,2026-07-28,N/A,NO,Rechazado,No Aplica,No Aplica,No Aplica,Positivo,Bloqueado
+TRAB-0043,Camila,Gutiérrez Gutiérrez,22.365.440-K,34,Minera Centinela,Ingeniero de Minas,Plazo Fijo,2024-09-17,2025-03-16,NO,Rechazado,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0044,Camila,Díaz Gutiérrez,15.038.571-4,54,Minera Los Pelambres (Antofagasta Minerals),Técnico Instrumental,Indefinido,2025-08-29,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0045,Andrea,Pérez Contreras,17.053.918-0,46,Codelco - División El Teniente,Supervisor de Mantenimiento,Faena,2025-09-24,2026-10-16,NO,Rechazado,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0046,Diego,Sepúlveda Contreras,17.212.326-7,59,SQM,Técnico Instrumental,Indefinido,2025-04-09,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0047,Camila,Contreras Araya,17.938.746-4,32,Collahuasi,Mecánico Maquinaria Pesada,Faena,2024-09-18,2026-01-28,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0048,Constanza,Castro Silva,21.287.638-4,41,Codelco - División Chuquicamata,Chofer de Bus de Traslado,Plazo Fijo,2026-07-04,2026-10-02,SI,Aprobado,Rechazado,Rechazado,Vigente,Negativo,Bloqueado
+TRAB-0049,Felipe,Castillo Espinoza,13.262.081-2,46,Kennecott Chile,Ingeniero de Minas,Plazo Fijo,2026-02-28,2027-02-28,NO,Pendiente,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0050,Natalia,Castro Díaz,23.059.727-0,49,Codelco - División Chuquicamata,Conductor de Camión Aljibe,Faena,2025-02-14,2026-04-07,SI,Aprobado,Vencido,Aprobado,Vigente,Negativo,Bloqueado
+TRAB-0051,Pedro,Pizarro Hernández,21.200.095-0,55,Teck Carmen de Andacollo,Supervisor de Mantenimiento,Indefinido,2024-06-16,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Positivo,Bloqueado
+TRAB-0052,Constanza,Gutiérrez Araya,17.159.521-1,57,Kennecott Chile,Conductor de Camión Aljibe,Faena,2024-02-28,2025-04-26,SI,Aprobado,Aprobado,Aprobado,Vigente,Positivo,Bloqueado
+TRAB-0053,María,Castillo Silva,14.606.980-3,50,Collahuasi,Operador Planta Concentradora,Indefinido,2025-12-01,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0054,Sebastián,Flores Rojas,12.321.531-5,31,Codelco - División Chuquicamata,Ingeniero de Minas,Faena,2026-02-23,2026-12-09,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0055,Felipe,Morales Flores,17.816.912-9,48,Minera Escondida (BHP),Chofer de Bus de Traslado,Indefinido,2025-06-26,N/A,SI,Rechazado,Aprobado,Rechazado,Vencida,Negativo,Bloqueado
+TRAB-0056,Juan,Rodríguez Sepúlveda,22.641.214-8,46,Anglo American - Los Bronces,Prevencionista de Riesgos (SNA),Faena,2024-07-07,2025-10-09,NO,Rechazado,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0057,María,Silva Martínez,17.312.114-4,53,Minera Escondida (BHP),Ingeniero de Minas,Indefinido,2024-09-13,N/A,NO,Pendiente,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0058,Fernanda,Soto Álvarez,17.841.505-7,30,SQM,Prevencionista de Riesgos (SNA),Plazo Fijo,2024-01-13,2024-07-11,NO,Rechazado,No Aplica,No Aplica,No Aplica,Positivo,Bloqueado
+TRAB-0059,Camila,González Rojas,20.783.549-7,49,Codelco - División El Teniente,Geólogo de Mina,Plazo Fijo,2026-06-08,2026-12-05,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0060,Jorge,Hernández Morales,15.662.319-6,46,Minera Los Pelambres (Antofagasta Minerals),Ingeniero de Minas,Indefinido,2024-03-27,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0061,Juan,Gutiérrez Flores,10.873.851-5,44,Codelco - División Chuquicamata,Técnico Instrumental,Plazo Fijo,2024-05-21,2025-05-21,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0062,Francisco,Contreras Álvarez,10.341.919-5,61,Codelco - División El Teniente,Chofer de Bus de Traslado,Plazo Fijo,2025-04-01,2026-04-01,SI,Aprobado,Vencido,Aprobado,Vencida,Negativo,Bloqueado
+TRAB-0063,Natalia,Rodríguez Soto,20.165.192-0,60,Collahuasi,Conductor de Camión Aljibe,Indefinido,2026-04-10,N/A,SI,Rechazado,Aprobado,Aprobado,No Posee,Negativo,Bloqueado
+TRAB-0064,Rodrigo,Reyes Contreras,11.275.009-5,59,Codelco - División Chuquicamata,Operador de Pala,Faena,2024-05-29,2025-04-28,SI,Pendiente,Vencido,Aprobado,No Posee,Negativo,Bloqueado
+TRAB-0065,Gonzalo,Flores Fuentes,21.098.486-4,45,Collahuasi,Prevencionista de Riesgos (SNA),Faena,2025-08-14,2026-02-16,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0066,José,Fuentes Rodríguez,20.663.348-3,51,Codelco - División El Teniente,Ingeniero de Minas,Plazo Fijo,2024-07-08,2025-07-08,NO,Pendiente,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0067,Daniela,Pizarro Flores,22.996.326-9,52,Kennecott Chile,Ingeniero de Minas,Faena,2024-11-30,2025-10-13,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0068,Constanza,Rojas Martínez,24.791.316-2,50,Codelco - División Chuquicamata,Geólogo de Mina,Faena,2024-11-12,2025-11-21,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0069,María,Morales Soto,18.179.730-5,35,Minera Centinela,Mecánico Maquinaria Pesada,Indefinido,2025-10-16,N/A,NO,Rechazado,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0070,Andrea,González Araya,13.205.394-2,27,Codelco - División Chuquicamata,Operador Planta Concentradora,Indefinido,2025-03-16,N/A,NO,Rechazado,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0071,Valentina,Torres Castillo,21.942.733-K,53,Kennecott Chile,Operador de Camión Extracción,Plazo Fijo,2025-10-01,2025-12-30,SI,Aprobado,Aprobado,Aprobado,No Posee,Negativo,Bloqueado
+TRAB-0072,María,Flores Araya,15.767.292-1,49,Teck Carmen de Andacollo,Electricista Mina,Indefinido,2024-08-09,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0073,Diego,Martínez Silva,12.024.269-9,34,Minera Centinela,Operador de Pala,Faena,2025-01-27,2025-10-28,SI,Aprobado,Aprobado,Rechazado,Vencida,Negativo,Bloqueado
+TRAB-0074,Fernanda,Espinoza Castro,18.801.946-4,60,Minera Los Pelambres (Antofagasta Minerals),Operador de Pala,Plazo Fijo,2025-09-29,2025-12-28,SI,Aprobado,Aprobado,Aprobado,Vigente,Positivo,Bloqueado
+TRAB-0075,Pedro,Martínez Muñoz,10.914.794-4,57,Minera Los Pelambres (Antofagasta Minerals),Operador Planta Concentradora,Plazo Fijo,2024-10-14,2025-04-12,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0076,Carolina,Sepúlveda Torres,18.031.491-2,50,Minera Centinela,Conductor de Camión Aljibe,Plazo Fijo,2025-11-13,2026-05-12,SI,Aprobado,Aprobado,Aprobado,Vencida,Negativo,Bloqueado
+TRAB-0077,Carolina,Castillo Tapia,10.899.411-2,31,Codelco - División El Teniente,Supervisor de Mantenimiento,Indefinido,2026-05-03,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0078,Andrea,Castro Fuentes,20.172.322-0,60,SQM,Chofer de Bus de Traslado,Faena,2025-07-05,2026-08-19,SI,Aprobado,Aprobado,Rechazado,Vencida,Negativo,Bloqueado
+TRAB-0079,Carolina,Valenzuela Muñoz,20.227.909-K,28,Codelco - División Chuquicamata,Técnico Instrumental,Plazo Fijo,2025-11-01,2026-11-01,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0080,Francisco,Soto Flores,11.259.379-8,32,Minera Escondida (BHP),Ingeniero de Minas,Indefinido,2024-08-23,N/A,NO,Rechazado,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0081,Diego,Muñoz Silva,14.833.597-7,40,Kennecott Chile,Operador de Pala,Faena,2025-12-02,2026-10-13,SI,Pendiente,Vencido,Rechazado,Vigente,Negativo,Bloqueado
+TRAB-0082,José,Flores Silva,20.865.507-7,31,Minera Los Pelambres (Antofagasta Minerals),Conductor de Camión Aljibe,Plazo Fijo,2026-05-29,2026-08-27,SI,Aprobado,Vencido,Rechazado,No Posee,Negativo,Bloqueado
+TRAB-0083,Cristian,Díaz Hernández,21.554.099-9,41,Anglo American - Los Bronces,Mecánico Maquinaria Pesada,Faena,2025-01-23,2026-03-31,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0084,Daniela,Muñoz Fuentes,22.323.434-6,42,SQM,Mecánico Maquinaria Pesada,Plazo Fijo,2026-04-27,2026-07-26,NO,Pendiente,No Aplica,No Aplica,No Aplica,Positivo,Bloqueado
+TRAB-0085,Carolina,González Castro,21.279.013-7,39,SQM,Operador de Camión Extracción,Plazo Fijo,2025-04-04,2026-04-04,SI,Pendiente,Rechazado,Aprobado,Vigente,Positivo,Bloqueado
+TRAB-0086,Felipe,Castillo Álvarez,18.249.789-5,27,Kennecott Chile,Electricista Mina,Indefinido,2025-08-22,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0087,Manuel,Morales Fuentes,21.637.913-K,53,Minera Los Pelambres (Antofagasta Minerals),Técnico Instrumental,Indefinido,2024-04-17,N/A,NO,Rechazado,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0088,Cristian,Rojas Morales,14.234.550-4,42,Collahuasi,Ingeniero de Minas,Faena,2024-04-06,2024-10-03,NO,Pendiente,No Aplica,No Aplica,No Aplica,Positivo,Bloqueado
+TRAB-0089,Cristian,Fuentes Muñoz,13.147.112-0,55,Minera Centinela,Supervisor de Mantenimiento,Indefinido,2024-10-27,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0090,Jorge,Martínez Flores,12.198.037-5,40,Kennecott Chile,Operador Planta Concentradora,Indefinido,2026-03-27,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Positivo,Bloqueado
+TRAB-0091,Paula,Silva Reyes,12.657.144-9,41,Teck Carmen de Andacollo,Operador de Camión Extracción,Faena,2025-06-07,2026-01-20,SI,Aprobado,Aprobado,Aprobado,Vigente,Negativo,Permitido
+TRAB-0092,María,Reyes Sepúlveda,18.537.455-7,39,Anglo American - Los Bronces,Geólogo de Mina,Indefinido,2025-11-22,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Positivo,Bloqueado
+TRAB-0093,Pedro,López Contreras,20.055.887-0,54,Codelco - División El Teniente,Operador de Pala,Indefinido,2024-05-29,N/A,SI,Aprobado,Aprobado,Rechazado,Vigente,Negativo,Permitido
+TRAB-0094,Diego,Gutiérrez Sepúlveda,24.050.514-K,59,SQM,Técnico Instrumental,Indefinido,2024-02-24,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0095,Andrea,Torres Rodríguez,15.577.416-6,57,Teck Carmen de Andacollo,Ingeniero de Minas,Indefinido,2023-12-17,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0096,Valentina,Silva Espinoza,16.425.184-7,36,Anglo American - Los Bronces,Operador de Camión Extracción,Indefinido,2024-06-27,N/A,SI,Aprobado,Rechazado,Aprobado,Vigente,Negativo,Bloqueado
+TRAB-0097,Carlos,Pérez Araya,19.901.584-8,43,Collahuasi,Geólogo de Mina,Plazo Fijo,2025-02-06,2025-08-05,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0098,Felipe,Castillo Pérez,11.255.409-1,52,Minera Los Pelambres (Antofagasta Minerals),Electricista Mina,Faena,2024-08-19,2025-09-06,NO,Pendiente,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0099,Sebastián,Tapia Flores,16.375.499-3,42,Kennecott Chile,Prevencionista de Riesgos (SNA),Plazo Fijo,2024-11-04,2025-02-02,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0100,Francisco,Gutiérrez Rojas,17.280.833-2,28,Collahuasi,Geólogo de Mina,Plazo Fijo,2024-08-18,2025-02-14,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0101,Sebastián,Pizarro Muñoz,14.921.894-K,44,Minera Centinela,Ingeniero de Minas,Plazo Fijo,2025-11-21,2026-11-21,NO,Aprobado,No Aplica,No Aplica,No Aplica,Positivo,Bloqueado
+TRAB-0102,Camila,Pizarro Soto,12.851.852-9,33,Collahuasi,Supervisor de Mantenimiento,Indefinido,2024-11-02,N/A,NO,Pendiente,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0103,María,Espinoza Pérez,13.895.475-5,51,Minera Los Pelambres (Antofagasta Minerals),Geólogo de Mina,Indefinido,2024-09-15,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0104,Diego,Tapia Flores,12.650.391-5,26,Kennecott Chile,Electricista Mina,Faena,2025-09-26,2026-10-28,NO,Pendiente,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0105,Cristian,Sepúlveda Contreras,16.454.081-4,52,Collahuasi,Chofer de Bus de Traslado,Indefinido,2024-12-21,N/A,SI,Aprobado,Vencido,Aprobado,Vigente,Negativo,Bloqueado
+TRAB-0106,Constanza,Tapia López,14.605.016-9,22,SQM,Técnico Instrumental,Faena,2026-06-09,2027-10-12,NO,Pendiente,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0107,Constanza,Sepúlveda Castro,23.402.648-0,36,SQM,Electricista Mina,Plazo Fijo,2024-10-16,2025-01-14,NO,Rechazado,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0108,Camila,Castro Gutiérrez,22.876.022-4,30,Collahuasi,Técnico Instrumental,Faena,2026-06-19,2027-05-23,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0109,Carolina,Rodríguez Gutiérrez,12.204.724-9,27,Minera Los Pelambres (Antofagasta Minerals),Electricista Mina,Faena,2025-05-30,2026-02-23,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0110,Paula,Flores Rodríguez,18.906.224-K,54,Minera Los Pelambres (Antofagasta Minerals),Conductor de Camión Aljibe,Indefinido,2024-01-06,N/A,SI,Aprobado,Aprobado,Rechazado,Vigente,Negativo,Permitido
+TRAB-0111,Cristian,Rojas Pérez,22.652.562-7,36,Anglo American - Los Bronces,Prevencionista de Riesgos (SNA),Indefinido,2026-04-28,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0112,David,Flores Díaz,17.630.043-0,45,Minera Los Pelambres (Antofagasta Minerals),Supervisor de Mantenimiento,Indefinido,2024-04-08,N/A,NO,Pendiente,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0113,José,Tapia Silva,17.910.069-6,23,SQM,Prevencionista de Riesgos (SNA),Indefinido,2024-01-04,N/A,NO,Rechazado,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0114,Patricia,Rojas Castillo,23.821.999-2,51,Minera Los Pelambres (Antofagasta Minerals),Técnico Instrumental,Indefinido,2026-04-01,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0115,Carlos,Sepúlveda Torres,11.948.178-2,28,Codelco - División Chuquicamata,Prevencionista de Riesgos (SNA),Plazo Fijo,2025-06-27,2025-12-24,NO,Aprobado,No Aplica,No Aplica,No Aplica,Positivo,Bloqueado
+TRAB-0116,Felipe,Espinoza Gutiérrez,22.190.310-0,31,Anglo American - Los Bronces,Técnico Instrumental,Plazo Fijo,2024-03-28,2024-09-24,NO,Rechazado,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0117,David,Muñoz Reyes,16.216.461-0,35,Kennecott Chile,Geólogo de Mina,Plazo Fijo,2024-03-06,2024-09-02,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0118,Andrea,Castillo Rodríguez,11.015.861-K,47,Minera Los Pelambres (Antofagasta Minerals),Chofer de Bus de Traslado,Plazo Fijo,2024-03-13,2024-09-09,SI,Aprobado,Aprobado,Rechazado,No Posee,Negativo,Bloqueado
+TRAB-0119,Carlos,Pizarro Morales,14.086.407-5,30,SQM,Chofer de Bus de Traslado,Plazo Fijo,2024-04-01,2025-04-01,SI,Aprobado,Vencido,Aprobado,Vigente,Negativo,Bloqueado
+TRAB-0120,Natalia,Pérez Pizarro,19.998.912-5,22,Minera Los Pelambres (Antofagasta Minerals),Conductor de Camión Aljibe,Plazo Fijo,2025-01-22,2025-07-21,SI,Aprobado,Aprobado,Rechazado,Vigente,Negativo,Permitido
+TRAB-0121,Juan,Rodríguez Pizarro,23.227.686-2,37,SQM,Electricista Mina,Plazo Fijo,2026-02-01,2026-07-31,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0122,Fernanda,Fuentes Araya,11.906.718-8,26,Kennecott Chile,Geólogo de Mina,Indefinido,2025-02-19,N/A,NO,Rechazado,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0123,Cristian,Araya Silva,20.319.780-1,24,Teck Carmen de Andacollo,Mecánico Maquinaria Pesada,Indefinido,2024-10-09,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0124,María,López Fuentes,21.510.805-1,28,Kennecott Chile,Operador Planta Concentradora,Indefinido,2026-05-15,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0125,Daniela,Pérez Rojas,12.117.143-4,39,SQM,Técnico Instrumental,Faena,2025-01-14,2025-12-26,NO,Aprobado,No Aplica,No Aplica,No Aplica,Positivo,Bloqueado
+TRAB-0126,Claudia,Sepúlveda Hernández,18.481.739-0,60,Anglo American - Los Bronces,Operador de Pala,Faena,2026-04-03,2027-07-09,SI,Pendiente,Aprobado,Aprobado,Vencida,Negativo,Bloqueado
+TRAB-0127,Felipe,Morales Álvarez,17.608.449-5,47,Anglo American - Los Bronces,Operador Planta Concentradora,Plazo Fijo,2025-09-12,2026-03-11,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0128,Gonzalo,Pérez Tapia,17.956.894-9,26,Collahuasi,Operador de Pala,Plazo Fijo,2025-05-13,2025-08-11,SI,Pendiente,Aprobado,Aprobado,No Posee,Negativo,Bloqueado
+TRAB-0129,Carolina,Flores Flores,15.530.541-7,29,Anglo American - Los Bronces,Electricista Mina,Faena,2023-12-09,2025-01-08,NO,Pendiente,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0130,Diego,Valenzuela Sepúlveda,15.899.644-5,28,SQM,Prevencionista de Riesgos (SNA),Plazo Fijo,2026-02-21,2027-02-21,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0131,José,Rodríguez Flores,16.166.651-5,29,Minera Los Pelambres (Antofagasta Minerals),Supervisor de Mantenimiento,Plazo Fijo,2024-04-24,2024-10-21,NO,Rechazado,No Aplica,No Aplica,No Aplica,Positivo,Bloqueado
+TRAB-0132,Daniela,Tapia Castillo,19.340.543-1,23,SQM,Técnico Instrumental,Faena,2025-10-29,2026-05-11,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0133,Valentina,Castro Sepúlveda,15.701.311-1,44,Minera Escondida (BHP),Conductor de Camión Aljibe,Plazo Fijo,2024-12-27,2025-12-27,SI,Aprobado,Aprobado,Aprobado,Vigente,Negativo,Permitido
+TRAB-0134,Fernanda,Araya Contreras,16.311.494-3,48,Kennecott Chile,Electricista Mina,Plazo Fijo,2025-07-16,2026-01-12,NO,Pendiente,No Aplica,No Aplica,No Aplica,Negativo,Bloqueado
+TRAB-0135,Natalia,Espinoza Valenzuela,11.425.342-0,25,Codelco - División El Teniente,Conductor de Camión Aljibe,Faena,2026-06-09,2027-01-16,SI,Aprobado,Rechazado,Rechazado,Vencida,Negativo,Bloqueado
+TRAB-0136,Daniela,Hernández Fuentes,14.582.979-0,35,Teck Carmen de Andacollo,Operador de Pala,Indefinido,2025-05-15,N/A,SI,Aprobado,Aprobado,Rechazado,No Posee,Negativo,Bloqueado
+TRAB-0137,Claudia,Tapia Sepúlveda,10.761.976-8,36,Anglo American - Los Bronces,Supervisor de Mantenimiento,Plazo Fijo,2026-07-22,2026-10-20,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0138,Natalia,Pérez Castro,14.286.905-8,40,Minera Centinela,Operador de Pala,Plazo Fijo,2025-03-07,2026-03-07,SI,Aprobado,Aprobado,Aprobado,Vencida,Positivo,Bloqueado
+TRAB-0139,Valentina,Silva Araya,19.373.825-2,44,Collahuasi,Ingeniero de Minas,Faena,2026-06-16,2027-07-24,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0140,Luis,Morales Espinoza,17.202.195-2,58,Anglo American - Los Bronces,Operador Planta Concentradora,Faena,2025-05-28,2026-04-21,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0141,Juan,Morales Soto,23.443.954-8,61,Kennecott Chile,Operador Planta Concentradora,Indefinido,2026-04-30,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0142,Francisco,Fuentes Espinoza,16.718.433-4,55,Collahuasi,Ingeniero de Minas,Indefinido,2024-06-26,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0143,Sebastián,Castro Soto,11.281.433-6,54,Collahuasi,Prevencionista de Riesgos (SNA),Faena,2026-01-12,2027-01-05,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0144,Francisco,Díaz Pérez,14.294.434-3,34,Codelco - División El Teniente,Supervisor de Mantenimiento,Plazo Fijo,2024-06-11,2025-06-11,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0145,Natalia,Castillo Torres,17.783.840-K,58,SQM,Geólogo de Mina,Faena,2023-12-26,2025-04-08,NO,Pendiente,No Aplica,No Aplica,No Aplica,Positivo,Bloqueado
+TRAB-0146,Sebastián,Castillo Morales,12.532.644-0,50,Collahuasi,Geólogo de Mina,Indefinido,2024-10-21,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0147,Carolina,Muñoz Rodríguez,18.511.700-7,26,Minera Los Pelambres (Antofagasta Minerals),Geólogo de Mina,Indefinido,2026-06-21,N/A,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0148,Constanza,Sepúlveda Rojas,20.815.708-5,27,SQM,Supervisor de Mantenimiento,Faena,2025-07-01,2026-08-21,NO,Rechazado,No Aplica,No Aplica,No Aplica,Positivo,Bloqueado
+TRAB-0149,Paula,Gutiérrez Muñoz,17.545.279-2,58,Codelco - División Chuquicamata,Electricista Mina,Faena,2025-03-29,2026-06-08,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
+TRAB-0150,Cristian,Díaz Pizarro,24.048.857-1,43,Collahuasi,Prevencionista de Riesgos (SNA),Faena,2026-02-03,2026-08-22,NO,Aprobado,No Aplica,No Aplica,No Aplica,Negativo,Permitido
